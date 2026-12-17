@@ -50,3 +50,7 @@
 ### V 1.0.11
 
 - All Enquire buttons now open the enquiry form directly (not the top of the contact page), with the chosen course already selected
+
+### V 1.0.12
+
+- Map shows the exact pin of the centre in Kasipeta, Venkatagiri

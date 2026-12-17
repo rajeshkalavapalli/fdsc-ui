@@ -9,8 +9,8 @@ export const contact = {
   whatsapp: '917032836912',
   email: 'Mailme.fdsc@gmail.com',
   addressLines: ['Kasipeta, Opposite RVM High School', 'Venkatagiri, Tirupati District', 'Andhra Pradesh'],
-  // Replace with the exact Google Maps share link once available.
-  mapsQuery: 'RVM High School, Kasipeta, Venkatagiri, Andhra Pradesh',
+  // Exact pin of the centre (13°57'20.5"N 79°34'47.8"E, plus code XH4H+7XG Venkatagiri).
+  mapsQuery: '13.955681,79.579939',
 }
 
 export const whatsappLink = (text = 'Hello FDSC, I would like to know about admissions.') =>
